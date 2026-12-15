@@ -1,5 +1,7 @@
 # Local TV Agent
 
+[![Checks](https://github.com/amogh-rathnam/local-tv-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/amogh-rathnam/local-tv-agent/actions/workflows/ci.yml)
+
 A macOS assistant that turns chat commands into TV remote actions. The MCP server exposes fixed tools for browsing apps, sending remote keys, and capturing screenshots on an explicitly configured Fire TV or a paired LG webOS TV. A local OpenAI-compatible model can drive the tools from the terminal or a browser.
 
 ## Set up
